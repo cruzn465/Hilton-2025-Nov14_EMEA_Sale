@@ -1,0 +1,94 @@
+body { margin:0px 0px; padding:0px; } 
+
+* { 
+	box-sizing: Border-box;
+	-webkit-backface-visibility: hidden;
+  	-webkit-perspective: 1000px; 
+	-ms-overflow-style: hidden;
+}
+
+#container{
+background-color: #783fc4;
+	position:absolute;
+	overflow:hidden;
+	border: 1px solid #515151;
+} 
+
+.sprite {
+	position:absolute;
+	background-repeat:no-repeat;
+}
+
+#star {
+    top: -15px;
+    left: 332px;
+    scale: .25;
+}
+
+.w100 {
+	width: 100%;
+	height: 100%;
+}
+
+#c1_2x {
+	left:37px;
+	top:33px;
+	width:219px;
+	height:24px;
+	background-image:url(../img/c1_2x.png);
+	background-size:219px 24px;
+}
+
+#c2_2x {
+	left:264px;
+	top:33px;
+	width:240px;
+	height:30px;
+	background-image:url(../img/c2_2x.png);
+	background-size:240px 30px;
+}
+
+#c3_2x {
+	left:36px;
+	top:34px;
+	width:397px;
+	height:29px;
+	background-image:url(../img/c3_2x.png);
+	background-size:397px 29px;
+}
+
+#cta_2x {
+	left:599px;
+	top:28px;
+	width:119px;
+	height:37px;
+	background-image:url(../img/cta_2x.png);
+	background-size:119px 37px;
+}
+
+#hiltonLogo_2x {
+	left:821px;
+	top:12px;
+	width:125px;
+	height:64px;
+	background-image:url(../img/hiltonLogo_2x.png);
+	background-size:125px 64px;
+}
+
+#sparkCopy_2x {
+	left:820px;
+	top:22px;
+	width:117px;
+	height:48px;
+	background-image:url(../img/sparkCopy_2x.png);
+	background-size:117px 48px;
+}
+
+#spark_cover {
+    position: relative;
+    left: 817px;
+    top: 21px;
+    width: 140px;
+    height: 55px;
+	background-color: #783fc4;
+}
