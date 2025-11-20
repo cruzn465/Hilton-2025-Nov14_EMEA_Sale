@@ -56,34 +56,8 @@ var dimensions = (function(){
   
   //timeline animation here
   tl
-  // f1 f2
-  // .staggerFrom([c1_2x,c2_2x],0.6,{opacity:0,ease:Power1.easeIn},0.8,"+=.2")
-  .staggerFrom([c1_2x,c2_2x],0.6,{opacity:0,ease:Power1.easeIn},0.9,"+=.2")
-
-  // f3 purple star expands and fills banner
-  .to(star,.7,{scale:15,x:-150,y:100,ease:Power3.easeIn},"+=.7")
-
-  // c3 & logo fade out
-  // .to([c3_2x,bottom_logo_2x,cta_2x],0.3,{opacity:0,ease:Power1.easeOut},"+=1")
-  .to([c3_2x,bottom_logo_2x,cta_2x],0.3,{opacity:0,ease:Power1.easeOut},"+=1.5")
-
-  // f4 spark logo fades in 
-  .from([logo_2x,starWhite,efCta_2x],0.3,{opacity:0,ease:Power1.easeIn},"+=.3")
-
-  // // starWhite anim 
-  // .to(starWhite, 0.5, { scale: 6.5, x: 20, y: 100, rotation: 30, ease: Power1.easeIn }, "+=.4")
-  // .to(starWhite, 0.6, { x: 5000, y: 20, rotation: 100, ease: Power1.easeIn }, "sp-=.1")
-  // starWhite anim SLOW
-  .to(starWhite, 0.5, { scale: 6.5, x: 20, y: 100, rotation: 30, ease: Power1.easeIn }, "+=.6")
-  .to(starWhite, 0.6, { x: 5000, y: 20, rotation: 100, ease: Power1.easeIn }, "sp-=.1")
-
-
-  // cover copy
-  .from(spark_cover, 0.5, { width: 0, ease: Power1.easeIn }, "sp-=.2")
-  .to([logo_2x,starWhite,],0.3,{opacity:0,ease:Power1.easeIn},"+=.3")
-
-  // ef spark logo fades out, hilton fades in
-  .from(logoH_2x,0.3,{opacity:0,ease:Power1.easeIn},"+=.1")
+  .staggerFrom([c1_2x,c2_2x,c3_2x,c4_2x],0.6,{opacity:0,y:10},0.3,"+=.2")
+  .from(c5_2x,0.3,{opacity:0,ease:Power1.easeIn},"+=.2")
 
   //.call(returnTimer)
   }
