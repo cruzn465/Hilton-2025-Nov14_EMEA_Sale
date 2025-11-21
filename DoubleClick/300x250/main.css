@@ -12,6 +12,7 @@ body { margin:0px 0px; padding:0px; }
 	position:absolute;
 	overflow:hidden;
 	border: 1px solid #515151;
+	cursor: pointer;
 } 
 
 .sprite {
